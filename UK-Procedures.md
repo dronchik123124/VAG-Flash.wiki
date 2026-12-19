@@ -56,3 +56,5 @@
 ---
 
 ‹ [Налаштування застосунку](https://github.com/dronchik123124/VAG-Flash/wiki/UK-Settings) · [Поширені запитання](https://github.com/dronchik123124/VAG-Flash/wiki/UK-FAQ) ›
+
+<!-- Managed by Publish guides -->

@@ -22,3 +22,5 @@
 ---
 
 ‹ [Отримайте файли](https://github.com/dronchik123124/VAG-Flash/wiki/UK-Downloads) · [Виконайте кроки](https://github.com/dronchik123124/VAG-Flash/wiki/UK-Steps) ›
+
+<!-- Managed by Publish guides -->

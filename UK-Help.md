@@ -46,3 +46,5 @@
 ---
 
 ‹ [Виконайте кроки](https://github.com/dronchik123124/VAG-Flash/wiki/UK-Steps) · [Налаштування застосунку](https://github.com/dronchik123124/VAG-Flash/wiki/UK-Settings) ›
+
+<!-- Managed by Publish guides -->

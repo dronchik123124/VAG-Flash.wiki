@@ -22,3 +22,5 @@ This separate Toolbox job reached Drives after download and verification. Its la
 ---
 
 ‹ [Get the files](https://github.com/dronchik123124/VAG-Flash/wiki/EN-Downloads) · [Follow the steps](https://github.com/dronchik123124/VAG-Flash/wiki/EN-Steps) ›
+
+<!-- Managed by Publish guides -->

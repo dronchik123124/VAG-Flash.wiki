@@ -46,3 +46,5 @@ Enter 1555 under Explain an error and choose Look up. The catalog returns the en
 ---
 
 ‹ [Follow the steps](https://github.com/dronchik123124/VAG-Flash/wiki/EN-Steps) · [App settings](https://github.com/dronchik123124/VAG-Flash/wiki/EN-Settings) ›
+
+<!-- Managed by Publish guides -->

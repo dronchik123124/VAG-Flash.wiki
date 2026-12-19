@@ -60,3 +60,5 @@
 ---
 
 ‹ [Встановлення та перші кроки](https://github.com/dronchik123124/VAG-Flash/wiki/UK-Start) · [Перевірте оновлення](https://github.com/dronchik123124/VAG-Flash/wiki/UK-Recipe) ›
+
+<!-- Managed by Publish guides -->

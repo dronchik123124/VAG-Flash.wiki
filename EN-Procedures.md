@@ -56,3 +56,5 @@ Use Prepare to check compatibility. This page shows all variants. Follow only th
 ---
 
 ‹ [App settings](https://github.com/dronchik123124/VAG-Flash/wiki/EN-Settings) · [Frequently asked questions](https://github.com/dronchik123124/VAG-Flash/wiki/EN-FAQ) ›
+
+<!-- Managed by Publish guides -->

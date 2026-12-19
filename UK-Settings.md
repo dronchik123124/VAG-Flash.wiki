@@ -22,3 +22,5 @@
 ---
 
 ‹ [Інструкції та допомога](https://github.com/dronchik123124/VAG-Flash/wiki/UK-Help) · [Каталог інструкцій](https://github.com/dronchik123124/VAG-Flash/wiki/UK-Procedures) ›
+
+<!-- Managed by Publish guides -->

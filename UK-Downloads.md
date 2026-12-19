@@ -52,3 +52,5 @@
 ---
 
 ‹ [Перевірте оновлення](https://github.com/dronchik123124/VAG-Flash/wiki/UK-Recipe) · [Підготуйте носій](https://github.com/dronchik123124/VAG-Flash/wiki/UK-Drives) ›
+
+<!-- Managed by Publish guides -->

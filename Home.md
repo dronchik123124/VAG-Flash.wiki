@@ -20,3 +20,5 @@ Find the software train on your unit, check what fits and follow the procedure f
 [VAG Flash handbook](https://dronchik123124.github.io/VAG-Flash/en/) · [Посібник VAG Flash](https://dronchik123124.github.io/VAG-Flash/uk/)
 
 [![VAG Flash](https://dronchik123124.github.io/VAG-Flash/screens/dark.webp)](https://dronchik123124.github.io/VAG-Flash/screens/dark.webp)
+
+<!-- Managed by Publish guides -->

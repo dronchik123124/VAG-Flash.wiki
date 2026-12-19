@@ -36,3 +36,5 @@ Review the train, packages, result and version in Report result. Cancel closes t
 ---
 
 ‹ [Prepare the drive](https://github.com/dronchik123124/VAG-Flash/wiki/EN-Drives) · [Guides and help](https://github.com/dronchik123124/VAG-Flash/wiki/EN-Help) ›
+
+<!-- Managed by Publish guides -->

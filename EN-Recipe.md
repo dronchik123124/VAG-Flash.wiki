@@ -34,3 +34,5 @@ Read Before you start. This recipe erases the target. Keep the original navigati
 ---
 
 ‹ [Identify the unit](https://github.com/dronchik123124/VAG-Flash/wiki/EN-Garage) · [Get the files](https://github.com/dronchik123124/VAG-Flash/wiki/EN-Downloads) ›
+
+<!-- Managed by Publish guides -->

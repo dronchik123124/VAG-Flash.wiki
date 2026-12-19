@@ -52,3 +52,5 @@ Choose the database format for your family. Supply the transmitter fields pi in 
 ---
 
 ‹ [Review an update](https://github.com/dronchik123124/VAG-Flash/wiki/EN-Recipe) · [Prepare the drive](https://github.com/dronchik123124/VAG-Flash/wiki/EN-Drives) ›
+
+<!-- Managed by Publish guides -->

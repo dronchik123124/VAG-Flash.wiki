@@ -34,3 +34,5 @@
 ---
 
 ‹ [Визначте магнітолу](https://github.com/dronchik123124/VAG-Flash/wiki/UK-Garage) · [Отримайте файли](https://github.com/dronchik123124/VAG-Flash/wiki/UK-Downloads) ›
+
+<!-- Managed by Publish guides -->

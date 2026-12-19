@@ -28,3 +28,5 @@ Garage offers a route for the Škoda. For MHI2Q_ER_AUG22_P5092 it shows no confi
 ---
 
 [Identify the unit](https://github.com/dronchik123124/VAG-Flash/wiki/EN-Garage) ›
+
+<!-- Managed by Publish guides -->

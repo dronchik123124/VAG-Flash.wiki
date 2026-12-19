@@ -36,3 +36,5 @@
 ---
 
 ‹ [Підготуйте носій](https://github.com/dronchik123124/VAG-Flash/wiki/UK-Drives) · [Інструкції та допомога](https://github.com/dronchik123124/VAG-Flash/wiki/UK-Help) ›
+
+<!-- Managed by Publish guides -->

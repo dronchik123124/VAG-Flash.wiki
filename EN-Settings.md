@@ -22,3 +22,5 @@ Choose System to follow the operating system or select Light or Dark. Changes ap
 ---
 
 ‹ [Guides and help](https://github.com/dronchik123124/VAG-Flash/wiki/EN-Help) · [Procedure library](https://github.com/dronchik123124/VAG-Flash/wiki/EN-Procedures) ›
+
+<!-- Managed by Publish guides -->

@@ -120,3 +120,5 @@ Sources checked · 2026-12-16
 ---
 
 [Procedure library](https://github.com/dronchik123124/VAG-Flash/wiki/EN-Procedures)
+
+<!-- Managed by Publish guides -->

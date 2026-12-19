@@ -74,3 +74,5 @@
 ---
 
 [Каталог інструкцій](https://github.com/dronchik123124/VAG-Flash/wiki/UK-Procedures)
+
+<!-- Managed by Publish guides -->

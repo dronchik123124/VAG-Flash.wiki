@@ -35,3 +35,5 @@ In the app, open the guide and choose Print or save as PDF. Save the PDF on the 
 ---
 
 ‹ [Procedure library](https://github.com/dronchik123124/VAG-Flash/wiki/EN-Procedures)
+
+<!-- Managed by Publish guides -->

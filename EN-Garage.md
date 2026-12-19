@@ -60,3 +60,5 @@ Delete opens a confirmation with the car name. Choose Cancel to keep the record.
 ---
 
 ‹ [Installation and first steps](https://github.com/dronchik123124/VAG-Flash/wiki/EN-Start) · [Review an update](https://github.com/dronchik123124/VAG-Flash/wiki/EN-Recipe) ›
+
+<!-- Managed by Publish guides -->
