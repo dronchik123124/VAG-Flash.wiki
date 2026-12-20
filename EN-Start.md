@@ -12,9 +12,9 @@ Check the GitHub releases page for a public build for your system. If no install
 
 ### Check compatibility
 
-Choose the brand and open “Where do I find this?”. Follow the instructions for your family. Copy the entire train, including the last letter. Record MU separately and keep leading zeros.
+If you need help locating the train, choose the brand and open “Where do I find this?”. Copy the entire train, including the last letter. Record MU separately and keep leading zeros.
 
-Enter MST2_EU_SK_ZR_P0478T and MU 0478 to reproduce this example. The app identifies MIB2 Standard, Technisat/Preh, EU, SK and ZR. Compare each field with the unit before saving.
+Leave Brand unset and enter MST2_EU_SK_ZR_P0478T and MU 0478. The app fills in Škoda from the SK code. If several brands share a code, such as SE for SEAT and CUPRA, choose the brand manually. Compare each field with the unit before saving.
 
 Garage offers a route for the Škoda. For MHI2Q_ER_AUG22_P5092 it shows no confirmed firmware path. Check other goals separately. A newer listing alone does not establish compatibility.
 

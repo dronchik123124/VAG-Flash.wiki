@@ -17,13 +17,13 @@ Open Garage and choose Add car. A name and the complete software train are requi
 
 ### Find the version screen
 
-Choose the brand and open “Where do I find this?”. Follow the instructions for your family. Copy the entire train, including the last letter. Record MU separately and keep leading zeros.
+If you need help locating the train, choose the brand and open “Where do I find this?”. Copy the entire train, including the last letter. Record MU separately and keep leading zeros.
 
 [![Find the version screen](https://dronchik123124.github.io/VAG-Flash/screens/find.webp)](https://dronchik123124.github.io/VAG-Flash/screens/find.webp)
 
 ### Check a Škoda example
 
-Enter MST2_EU_SK_ZR_P0478T and MU 0478 to reproduce this example. The app identifies MIB2 Standard, Technisat/Preh, EU, SK and ZR. Compare each field with the unit before saving.
+Leave Brand unset and enter MST2_EU_SK_ZR_P0478T and MU 0478. The app fills in Škoda from the SK code. If several brands share a code, such as SE for SEAT and CUPRA, choose the brand manually. Compare each field with the unit before saving.
 
 [![Check a Škoda example](https://dronchik123124.github.io/VAG-Flash/screens/add.webp)](https://dronchik123124.github.io/VAG-Flash/screens/add.webp)
 

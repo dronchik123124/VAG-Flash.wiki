@@ -2,7 +2,7 @@
 
 ## Procedure library
 
-Catalog 2026-12-19.1
+Catalog 2026-12-20.1
 
 > [!WARNING]
 > An incorrect update can disable the unit and affect your warranty. Stop if the equipment, version or menu differs from your recipe.
